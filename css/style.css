@@ -428,7 +428,7 @@ section[id] {
 
 .accueil__image {
   height: 300px;
-  background: url("../images/hero-galerie.jpg") 78% center / cover no-repeat;
+  background: url("../images/hero-galerie-mobile.jpg") 78% center / cover no-repeat;
 }
 
 .oeuvres {
